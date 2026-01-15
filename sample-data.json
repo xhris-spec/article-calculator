@@ -1,0 +1,181 @@
+[
+  {
+    "id": "s1",
+    "name": "Espresso 250g",
+    "slogan": "Intense flavour",
+    "netPrice": 4.5,
+    "vatRatio": 0.19,
+    "salesPrice": 5.36,
+    "discounts": [
+      { "id": "espresso_10_percent", "type": "percentage", "percentage": 0.1, "startDate": "2021-03-10", "endDate": "2021-03-20" }
+    ]
+  },
+  {
+    "id": "s2",
+    "name": "Organic Honey",
+    "slogan": "Pure and natural",
+    "netPrice": 7.0,
+    "vatRatio": 0.07,
+    "salesPrice": 7.49,
+    "discounts": [
+      { "id": "honey_absolute_0_4", "type": "absolute", "amount": 0.4, "startDate": "2021-03-01", "endDate": "2021-03-31" },
+      { "id": "honey_5_percent_mid", "type": "percentage", "percentage": 0.05, "startDate": "2021-03-15", "endDate": "2021-03-18" }
+    ]
+  },
+  {
+    "id": "s3",
+    "name": "Green Tea 50bags",
+    "slogan": "Daily relax",
+    "netPrice": 3.5,
+    "vatRatio": 0.07,
+    "salesPrice": 3.75
+  },
+  {
+    "id": "s4",
+    "name": "Dark Chocolate 100g",
+    "slogan": "Rich and smooth",
+    "netPrice": 2.0,
+    "vatRatio": 0.19,
+    "salesPrice": 2.38,
+    "discounts": [
+      { "id": "chocolate_5_percent", "type": "percentage", "percentage": 0.05, "startDate": "2021-03-01", "endDate": "2021-03-31" }
+    ]
+  },
+  {
+    "id": "s5",
+    "name": "Almond Milk 1L",
+    "slogan": "Plant-based goodness",
+    "netPrice": 1.5,
+    "vatRatio": 0.07,
+    "salesPrice": 1.61,
+    "discounts": [
+      { "id": "milk_absolute_0_05", "type": "absolute", "amount": 0.05, "startDate": "2021-03-10", "endDate": "2021-03-25" },
+      { "id": "milk_5_percent_weekend", "type": "percentage", "percentage": 0.05, "startDate": "2021-03-20", "endDate": "2021-03-21" }
+    ]
+  },
+  {
+    "id": "s6",
+    "name": "Whole Grain Bread",
+    "slogan": "Healthy and tasty",
+    "netPrice": 2.5,
+    "vatRatio": 0.07,
+    "salesPrice": 2.68,
+    "discounts": [
+      { "id": "bread_absolute_1", "type": "absolute", "amount": 1.0, "startDate": "2021-02-15", "endDate": "2021-02-28" },
+      { "id": "bread_5_percent", "type": "percentage", "percentage": 0.05, "startDate": "2021-03-01", "endDate": "2021-03-15" }
+    ]
+  },
+  {
+    "id": "s7",
+    "name": "Premium Olive Oil 500ml",
+    "slogan": "Extra virgin quality",
+    "netPrice": 8.0,
+    "vatRatio": 0.07,
+    "salesPrice": 8.56,
+    "discounts": [
+      { "id": "oil_5_percent", "type": "percentage", "percentage": 0.05, "startDate": "2021-03-01", "endDate": "2021-03-31" }
+    ]
+  },
+  {
+    "id": "s8",
+    "name": "Sparkling Water 6-pack",
+    "slogan": "Refreshingly crisp",
+    "netPrice": 3.0,
+    "vatRatio": 0.19,
+    "salesPrice": 3.57,
+    "discounts": [
+      { "id": "water_absolute_0_5", "type": "absolute", "amount": 0.5, "startDate": "2021-03-15", "endDate": "2021-03-16" },
+      { "id": "water_30_percent", "type": "percentage", "percentage": 0.3, "startDate": "2021-03-17", "endDate": "2021-03-18" }
+    ]
+  },
+  {
+    "id": "s9",
+    "name": "Organic Apples 1kg",
+    "slogan": "Fresh from the farm",
+    "netPrice": 2.2,
+    "vatRatio": 0.07,
+    "salesPrice": 2.35
+  },
+  {
+    "id": "s10",
+    "name": "Cheddar Cheese 200g",
+    "slogan": "Sharp and creamy",
+    "netPrice": 4.0,
+    "vatRatio": 0.07,
+    "salesPrice": 4.28,
+    "discounts": [
+      { "id": "cheese_absolute_0_2", "type": "absolute", "amount": 0.2, "startDate": "2021-03-10", "endDate": "2021-03-20" }
+    ]
+  },
+  {
+    "id": "s11",
+    "name": "Expensive Wine 750ml",
+    "slogan": "Premium vintage",
+    "netPrice": 20.0,
+    "vatRatio": 0.19,
+    "salesPrice": 23.8,
+    "discounts": [
+      { "id": "wine_absolute_5", "type": "absolute", "amount": 5.0, "startDate": "2021-03-01", "endDate": "2021-03-31" },
+      { "id": "wine_percentage_20", "type": "percentage", "percentage": 0.2, "startDate": "2021-03-01", "endDate": "2021-03-31" }
+    ]
+  },
+  {
+    "id": "s12",
+    "name": "Classic Book",
+    "slogan": "Timeless literature",
+    "netPrice": 10.0,
+    "vatRatio": 0.07,
+    "salesPrice": 10.7,
+    "discounts": [
+      { "id": "book_absolute_0_5", "type": "absolute", "amount": 0.5, "startDate": "2021-03-01", "endDate": "2021-03-31" },
+      { "id": "book_percentage_5", "type": "percentage", "percentage": 0.05, "startDate": "2021-03-01", "endDate": "2021-03-31" }
+    ]
+  },
+  {
+    "id": "s13",
+    "name": "Toy Car",
+    "slogan": "Fun for kids",
+    "netPrice": 5.0,
+    "vatRatio": 0.19,
+    "salesPrice": 5.95,
+    "discounts": [
+      { "id": "toy_percentage_10", "type": "percentage", "percentage": 0.1, "startDate": "2021-03-20", "endDate": "2021-03-25" }
+    ]
+  },
+  {
+    "id": "s14",
+    "name": "Smart Gadget",
+    "slogan": "Tech innovation",
+    "netPrice": 15.0,
+    "vatRatio": 0.19,
+    "salesPrice": 17.85,
+    "discounts": [
+      { "id": "gadget_absolute_2", "type": "absolute", "amount": 2.0, "startDate": "2021-03-01", "endDate": "2021-03-10" }
+    ]
+  },
+  {
+    "id": "s15",
+    "name": "Luxury Watch",
+    "slogan": "Elegant timepiece",
+    "netPrice": 50.0,
+    "vatRatio": 0.19,
+    "salesPrice": 59.5,
+    "discounts": [
+      { "id": "watch_percentage_10", "type": "percentage", "percentage": 0.1, "startDate": "2021-03-01", "endDate": "2021-03-31" },
+      { "id": "watch_absolute_9", "type": "absolute", "amount": 9.0, "startDate": "2021-03-01", "endDate": "2021-03-31" }
+    ]
+  },
+  {
+    "id": "s16",
+    "name": "Designer Bag",
+    "slogan": "Fashion statement",
+    "netPrice": 30.0,
+    "vatRatio": 0.19,
+    "salesPrice": 35.7,
+    "discounts": [
+      { "id": "bag_absolute_4", "type": "absolute", "amount": 4.0, "startDate": "2021-03-01", "endDate": "2021-03-31" },
+      { "id": "bag_absolute_6", "type": "absolute", "amount": 6.0, "startDate": "2021-03-01", "endDate": "2021-03-31" },
+      { "id": "bag_percentage_15", "type": "percentage", "percentage": 0.15, "startDate": "2021-03-01", "endDate": "2021-03-31" }
+    ]
+  }
+]

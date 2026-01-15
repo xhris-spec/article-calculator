@@ -1,0 +1,202 @@
+[
+  {
+    "articleId": "s1",
+    "articleName": "Espresso 250g",
+    "dateISO": "2021-03-15",
+    "grossPrice": 4.82,
+    "salesPrice": 5.36,
+    "appliedDiscount": {
+      "id": "espresso_10_percent",
+      "type": "percentage",
+      "percentage": 0.1,
+      "startDate": "2021-03-10",
+      "endDate": "2021-03-20"
+    }
+  },
+  {
+    "articleId": "s2",
+    "articleName": "Organic Honey",
+    "dateISO": "2021-03-15",
+    "grossPrice": 7.09,
+    "salesPrice": 7.49,
+    "appliedDiscount": {
+      "id": "honey_absolute_0_4",
+      "type": "absolute",
+      "amount": 0.4,
+      "startDate": "2021-03-01",
+      "endDate": "2021-03-31"
+    }
+  },
+  {
+    "articleId": "s3",
+    "articleName": "Green Tea 50bags",
+    "dateISO": "2021-03-15",
+    "grossPrice": 3.75,
+    "salesPrice": 3.75,
+    "appliedDiscount": null
+  },
+  {
+    "articleId": "s4",
+    "articleName": "Dark Chocolate 100g",
+    "dateISO": "2021-03-15",
+    "grossPrice": 2.26,
+    "salesPrice": 2.38,
+    "appliedDiscount": {
+      "id": "chocolate_5_percent",
+      "type": "percentage",
+      "percentage": 0.05,
+      "startDate": "2021-03-01",
+      "endDate": "2021-03-31"
+    }
+  },
+  {
+    "articleId": "s5",
+    "articleName": "Almond Milk 1L",
+    "dateISO": "2021-03-15",
+    "grossPrice": 1.56,
+    "salesPrice": 1.61,
+    "appliedDiscount": {
+      "id": "milk_absolute_0_05",
+      "type": "absolute",
+      "amount": 0.05,
+      "startDate": "2021-03-10",
+      "endDate": "2021-03-25"
+    }
+  },
+  {
+    "articleId": "s6",
+    "articleName": "Whole Grain Bread",
+    "dateISO": "2021-03-15",
+    "grossPrice": 2.55,
+    "salesPrice": 2.68,
+    "appliedDiscount": {
+      "id": "bread_5_percent",
+      "type": "percentage",
+      "percentage": 0.05,
+      "startDate": "2021-03-01",
+      "endDate": "2021-03-15"
+    }
+  },
+  {
+    "articleId": "s7",
+    "articleName": "Premium Olive Oil 500ml",
+    "dateISO": "2021-03-15",
+    "grossPrice": 8.13,
+    "salesPrice": 8.56,
+    "appliedDiscount": {
+      "id": "oil_5_percent",
+      "type": "percentage",
+      "percentage": 0.05,
+      "startDate": "2021-03-01",
+      "endDate": "2021-03-31"
+    }
+  },
+  {
+    "articleId": "s8",
+    "articleName": "Sparkling Water 6-pack",
+    "dateISO": "2021-03-15",
+    "grossPrice": 3.07,
+    "salesPrice": 3.57,
+    "appliedDiscount": {
+      "id": "water_absolute_0_5",
+      "type": "absolute",
+      "amount": 0.5,
+      "startDate": "2021-03-15",
+      "endDate": "2021-03-16"
+    }
+  },
+  {
+    "articleId": "s9",
+    "articleName": "Organic Apples 1kg",
+    "dateISO": "2021-03-15",
+    "grossPrice": 2.35,
+    "salesPrice": 2.35,
+    "appliedDiscount": null
+  },
+  {
+    "articleId": "s10",
+    "articleName": "Cheddar Cheese 200g",
+    "dateISO": "2021-03-15",
+    "grossPrice": 4.08,
+    "salesPrice": 4.28,
+    "appliedDiscount": {
+      "id": "cheese_absolute_0_2",
+      "type": "absolute",
+      "amount": 0.2,
+      "startDate": "2021-03-10",
+      "endDate": "2021-03-20"
+    }
+  },
+  {
+    "articleId": "s11",
+    "articleName": "Expensive Wine 750ml",
+    "dateISO": "2021-03-15",
+    "grossPrice": 20,
+    "salesPrice": 23.8,
+    "appliedDiscount": {
+      "id": "wine_absolute_5",
+      "type": "absolute",
+      "amount": 5,
+      "startDate": "2021-03-01",
+      "endDate": "2021-03-31"
+    }
+  },
+  {
+    "articleId": "s12",
+    "articleName": "Classic Book",
+    "dateISO": "2021-03-15",
+    "grossPrice": 10.16,
+    "salesPrice": 10.7,
+    "appliedDiscount": {
+      "id": "book_percentage_5",
+      "type": "percentage",
+      "percentage": 0.05,
+      "startDate": "2021-03-01",
+      "endDate": "2021-03-31"
+    }
+  },
+  {
+    "articleId": "s13",
+    "articleName": "Toy Car",
+    "dateISO": "2021-03-15",
+    "grossPrice": 5.95,
+    "salesPrice": 5.95,
+    "appliedDiscount": null
+  },
+  {
+    "articleId": "s14",
+    "articleName": "Smart Gadget",
+    "dateISO": "2021-03-15",
+    "grossPrice": 17.85,
+    "salesPrice": 17.85,
+    "appliedDiscount": null
+  },
+  {
+    "articleId": "s15",
+    "articleName": "Luxury Watch",
+    "dateISO": "2021-03-15",
+    "grossPrice": 50.5,
+    "salesPrice": 59.5,
+    "appliedDiscount": {
+      "id": "watch_absolute_9",
+      "type": "absolute",
+      "amount": 9,
+      "startDate": "2021-03-01",
+      "endDate": "2021-03-31"
+    }
+  },
+  {
+    "articleId": "s16",
+    "articleName": "Designer Bag",
+    "dateISO": "2021-03-15",
+    "grossPrice": 30,
+    "salesPrice": 35.7,
+    "appliedDiscount": {
+      "id": "bag_absolute_6",
+      "type": "absolute",
+      "amount": 6,
+      "startDate": "2021-03-01",
+      "endDate": "2021-03-31"
+    }
+  }
+]
